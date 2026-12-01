@@ -122,20 +122,6 @@ Experience with multi-camera processing, industrial safety monitoring, object tr
 | [Prediction vs. Ground Truth](https://github.com/Udit0495/comapre_with_model-groundtruth) | Model prediction and ground-truth comparison | Python, Computer Vision |
 | [Image Classification](https://github.com/Udit0495/Classification-Resnet50) | Transfer learning, classification and ONNX export | ResNet50, ONNX |
 
-## Freelance Services & Technical Consulting
-
-I am interested in project-based collaborations in the following areas:
-
-- Custom computer vision application development and model training
-- ANPR, vehicle tracking, speed estimation and traffic analytics
-- Real-time CCTV and multi-camera video analytics
-- Industrial safety monitoring and visual inspection
-- Vision-language models, OCR and open-vocabulary segmentation
-- TensorRT, OpenVINO and ONNX inference optimization
-- NVIDIA Jetson, Raspberry Pi and edge AI deployment
-- Existing computer vision pipeline debugging and performance improvement
-
-For project inquiries, please share your use case, sample data, target hardware and expected performance requirements.
 
 ## Education & Certifications
 
