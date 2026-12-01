@@ -64,34 +64,6 @@ My work spans the complete AI development lifecycle — from data preparation, m
 - Multi-camera RTSP pipelines, batched inference, NVDEC hardware decoding and stream reconnection
 - Python, C/C++, SQL, Bash, Flask, Docker, Git and Linux
 
-## Professional Experience
-
-### AI Engineer — Intozi Tech
-**August 2026 – Present | Gurugram, India**
-
-Working on Ikshana, an AI-powered video analytics platform that transforms CCTV and video feeds into real-time operational intelligence. My work includes computer vision analytics, inference pipelines, tracking, segmentation and deployment optimization.
-
-### Senior Engineer — R&D, Computer Vision & ML — VaaaN Infra Pvt. Ltd.
-**September 2025 – May 2026 | Faridabad, India**
-
-- Led development and deployment of an ARAI-certified speed violation detection system.
-- Developed VLM-based automated annotation pipelines using AutoDistill and implemented Gemma-based OCR for ANPR.
-- Worked on edge AI optimization, smart city applications and intelligent transportation systems.
-- Mentored junior engineers and collaborated with hardware, product and field teams.
-
-### R&D Engineer — Computer Vision & ML — VaaaN Infra Pvt. Ltd.
-**April 2023 – August 2025 | Faridabad, India**
-
-- Stabilized radar–camera fusion, timestamp synchronization and vehicle association for speed violation detection.
-- Developed CPU-based multi-camera inference pipelines using YOLO and OpenVINO.
-- Built universal number plate detection and scalable Flask APIs for traffic analytics.
-- Optimized inference for edge hardware through quantization and memory management.
-
-### R&D Intern — VaaaN Infra Pvt. Ltd.
-**February 2023 – April 2023**
-
-Prototyped vehicle detection and classification models and benchmarked computer vision architectures on GPU and edge devices.
-
 ## Selected Professional Projects
 
 ### Automatic Number Plate Recognition (ANPR)
