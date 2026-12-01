@@ -147,6 +147,5 @@ For project inquiries, please share your use case, sample data, target hardware 
 ## Let's Connect
 
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?logo=gmail&logoColor=white)](mailto:uditbajpai0495@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Udit0495-181717?logo=github&logoColor=white)](https://github.com/Udit0495)
 
 **Building practical AI solutions with a focus on accuracy, speed, reliability and real-world deployment.**
