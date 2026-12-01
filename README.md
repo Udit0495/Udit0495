@@ -6,7 +6,7 @@ I am an AI Engineer with 3+ years of experience building production-grade comput
 
 My work spans the complete AI development lifecycle — from data preparation, model training and evaluation to inference optimization, multi-camera processing and production deployment.
 
-📍 Delhi-NCR, India · [Email](mailto:uditbajpai0495@gmail.com) · [GitHub](https://github.com/Udit0495)
+📍 Delhi-NCR, India · [Email](mailto:uditbajpai0495@gmail.com)
 
 ## Professional Highlights
 
